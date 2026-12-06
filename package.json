@@ -14,13 +14,13 @@
   },
   "dependencies": {
     "@iconify-json/mdi": "^1.2.3",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "astro-icon": "^1.2.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@biomejs/biome": "2.6.9",
-    "sharp": "^0.35.5",
+    "@biomejs/biome": "2.6.10",
+    "sharp": "^0.35.6",
     "typescript": "^6.0.3"
   },
   "engines": {
