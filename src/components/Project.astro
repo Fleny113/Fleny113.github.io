@@ -24,7 +24,9 @@ interface Props {
             </div>
             <div class="tags-wrapper">
                 {Astro.props.tags?.map((tag) => (
-                    <span class="project-tag" style={`--tag-color: ${tag.color}`}>{tag.text}</span>
+                    <span class="project-tag" style={`--tag-color: ${tag.color}`}>
+                        {tag.text}
+                    </span>
                 ))}
             </div>
         </div>

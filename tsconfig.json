@@ -1,10 +1,18 @@
 {
     "extends": "astro/tsconfigs/strictest",
     "compilerOptions": {
+        // astro-icon Icon.astro has a type error around this option.
+        "noUncheckedIndexedAccess": false,
         "paths": {
             "#/*": ["./src/*"]
         }
     },
-    "include": [".astro/types.d.ts", "**/*"],
+    "contentMappers": [
+        {
+            "package": "@astrojs/ts-content-mapper",
+            "extensions": [".astro"]
+        }
+    ],
+    "include": [".astro/types.d.ts", "src/**/*"],
     "exclude": ["dist"]
 }

@@ -11,7 +11,7 @@ updates:
           interval: "weekly"
       groups:
           dependency-bumps:
-                patterns: ['*']
+              patterns: ["*"]
     - package-ecosystem: "github-actions"
       directory: "/"
       schedule:

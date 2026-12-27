@@ -1,6 +1,6 @@
 allowBuilds:
-  esbuild: true
+    esbuild: true
 
 minimumReleaseAgeExclude:
-  - '@astrojs/markdown-satteri@0.3.1'
-  - astro@7.0.0
+    - "@astrojs/markdown-satteri@0.3.1"
+    - astro@7.0.0

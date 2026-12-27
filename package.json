@@ -7,7 +7,7 @@
   "scripts": {
     "astro": "astro",
     "build": "astro build",
-    "check": "astro check",
+    "check": "astro sync && tsc --runExternalCode --noEmit",
     "dev": "astro dev",
     "lint": "biome check",
     "lint:fix": "biome check --write"
@@ -19,6 +19,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@astrojs/ts-content-mapper": "^0.2.1",
     "@biomejs/biome": "2.6.12",
     "sharp": "^0.35.6",
     "typescript": "^7.1.2"
@@ -29,7 +30,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.1.0",
+      "version": "12.31.0",
       "onFail": "download"
     }
   }
